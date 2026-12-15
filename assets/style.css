@@ -44,6 +44,14 @@ padding:9px 12px;font:inherit}
 .aff{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .aff ul{margin:0;padding-left:18px}
 .aff li{margin:6px 0}
+.aff-note{color:var(--muted);font-size:13px;margin:0 0 12px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.offer{background:#fafbff;border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.offer-badge{align-self:flex-start;background:#eef3ff;color:var(--accent);font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px}
+.offer-name{font-weight:600;font-size:16px}
+.offer-note{color:var(--muted);font-size:13px;margin:0;flex:1}
+.offer-btn{display:inline-block;text-align:center;background:var(--accent);color:#fff;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px}
+.offer-btn:hover{text-decoration:none;opacity:.92}
 .arch{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .arch a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:8px;
 padding:6px 10px;font-size:14px;color:var(--ink)}
