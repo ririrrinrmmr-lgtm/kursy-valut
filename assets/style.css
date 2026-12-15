@@ -50,6 +50,11 @@ padding:6px 10px;font-size:14px;color:var(--ink)}
 .arch a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 footer.site{border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px}
 footer.site .wrap{padding:18px 16px}
+.foot-links{margin-top:8px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+.doc h2{margin-top:22px}
+.doc ul{padding-left:20px}
+.doc li{margin:6px 0}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:18px 0}
 @media(max-width:640px){
  h1{font-size:21px}
